@@ -192,6 +192,7 @@ exclude:
   - README
   - tmp
   - vendor
+  - Zhuoxiao_Zhang_CV_CS.pdf
 keep_files:
   - .git
   - .svn

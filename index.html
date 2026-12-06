@@ -447,14 +447,13 @@
       <h1 class="hero-name">Zhuoxiao Zhang<br><span class="warren">(Warren)</span></h1>
       <p class="hero-tagline">Dual-Degree Student · CS × ECE</p>
       <p class="hero-summary">
-        I build applied machine learning systems and scalable software for data pipelines, model deployment, and data-driven engineering. My work spans battery health analytics, optimization, computer vision, and interactive applications.
+        I build and test software in C++ and Python. My recent work includes electric fleet routing, semantic segmentation, and battery health estimation. I’m seeking software engineering and AI/ML internship and full-time roles.
       </p>
       <div class="hero-badges">
         <span class="badge">🎓 UMich CS · GPA 3.94</span>
         <span class="badge">🎓 SJTU ECE · GPA 3.64</span>
         <span class="badge green">● U.S. Permanent Resident</span>
         <span class="badge">📍 Ann Arbor, MI</span>
-        <span class="badge">🚗 Michigan Driver's License</span>
       </div>
       <div class="hero-cta">
         <a href="#projects" class="btn btn-primary">
@@ -462,9 +461,6 @@
         </a>
         <a href="https://github.com/ZxZhang914" target="_blank" class="btn btn-outline">
           ⎇ GitHub
-        </a>
-        <a href="Zhuoxiao_Zhang_CV_CS.pdf" download class="btn btn-outline">
-          ↧ Download CV
         </a>
         <a href="mailto:waenx@umich.edu" class="btn btn-outline">
           ✉ Contact Me
@@ -489,8 +485,7 @@
             <span class="edu-gpa">GPA 3.94 / 4.00</span>
           </div>
           <div class="coursework">
-            <div class="coursework-row"><span class="coursework-label">Completed</span>EECS 281 Data Structures &amp; Algorithms · EECS 370 Computer Organization · IOE 511 Continuous Optimization</div>
-            <div class="coursework-row"><span class="coursework-label">Current</span>EECS 442 Computer Vision · EECS 445 Machine Learning · EECS 484 Database Management Systems</div>
+            <div class="coursework-row"><span class="coursework-label">Coursework</span>Computer Vision · Machine Learning · Database Management Systems · Data Structures &amp; Algorithms</div>
           </div>
         </div>
         <div class="card-meta">
@@ -503,11 +498,11 @@
     <div class="card fade-in">
       <div class="card-header">
         <div>
-          <div class="card-title">Shanghai Jiao Tong University <span style="color:var(--text-muted);font-weight:400;font-size:0.85rem;">(Top 5 in China)</span></div>
+          <div class="card-title">Shanghai Jiao Tong University</div>
           <div class="card-subtitle">B.S. in Electrical and Computer Engineering (ECE)</div>
           <div style="margin-top:0.5rem;">
             <span class="edu-gpa">GPA 3.64 / 4.00</span>
-            <span class="edu-gpa">Top 25% in Major</span>
+            <span class="edu-gpa">Top 20%</span>
           </div>
           <div class="coursework">
             <div class="coursework-row"><span class="coursework-label">Completed</span>ECE 3110J Electronic Circuits · ECE 2700J Logic Design · ECE 4010J Probabilistic Methods</div>
@@ -567,27 +562,9 @@
         </div>
       </div>
       <ul>
-        <li>Built an end-to-end ML pipeline for lithium-ion battery health estimation from EIS data, achieving <strong>98.5% classification accuracy</strong> on circuit-model structure with CNN, DNN, and MLP models in TensorFlow</li>
-        <li>Generated simulated datasets for six candidate equivalent circuit models and ran self- and cross-fitting experiments to evaluate model identifiability and fitting robustness</li>
-        <li>Developed a modular Python benchmarking suite across linear, MLP, and XGBoost model families to test whether each model's health information is consistent across model types</li>
-        <li>Designed a weighted ranking framework with data-driven weights and robustness checks, showing that the best-fitting model is not necessarily the best predictor and motivating task-aware model selection</li>
-      </ul>
-    </div>
-
-    <div class="card fade-in">
-      <div class="card-header">
-        <div>
-          <div class="card-title">University of Michigan — Intelligence & Human Augmentation Lab</div>
-          <div class="card-subtitle">Undergraduate Research Assistant</div>
-        </div>
-        <div class="card-meta">
-          <div class="card-date">Sep 2025 – Jan 2026</div>
-          <div class="card-location">Ann Arbor, MI</div>
-        </div>
-      </div>
-      <ul>
-        <li>Contributed to the project <em>"Emotion Recognition through Multimodal Data"</em></li>
-        <li>Preprocessed driving, HR, and EDA data; extracted features; implemented ML models in Python</li>
+        <li>Classified equivalent circuit models (ECMs) from battery electrochemical impedance spectroscopy (EIS) data using TensorFlow CNNs and MLPs, reaching <strong>98.5% accuracy</strong>.</li>
+        <li>Found that EIS fit alone was insufficient for selecting models that estimate battery state of health (SOH). Time-constant degradation helped identify models with more accurate estimates.</li>
+        <li>Built a two-stage ECM selection framework that filters models by EIS fit and ranks them by SOH error, improving SOH estimation in <strong>74% of cases</strong>.</li>
       </ul>
     </div>
   </section>
@@ -602,19 +579,60 @@
     <div class="card fade-in">
       <div class="card-header">
         <div>
-          <div class="card-title">ISUZU Motors × University of Michigan MDP</div>
-          <div class="card-subtitle">Battery-Electric Fleet Routing · Python · Google OR-Tools · Flask · REST APIs</div>
+          <div class="card-title">Isuzu Technical Center of America × University of Michigan MDP</div>
+          <div class="card-subtitle">Battery-Electric Fleet Routing · Google Routes API · pytest</div>
         </div>
         <div class="card-meta">
-          <div class="card-date">Jan 2026 – Present</div>
-          <div class="card-location">Ann Arbor, MI</div>
+          <div class="card-date">Jan 2026 – Dec 2026</div>
         </div>
       </div>
       <ul>
-        <li>Developed routing optimization algorithms for an industry-sponsored battery-electric fleet planning system, implementing a TSP baseline and integrating Google OR-Tools for constrained vehicle routing with a physics-informed energy model</li>
-        <li>Designed a dynamic replanning approach incorporating real-time traffic updates, route stability, and operational constraints to adapt existing routes to changing conditions</li>
-        <li>Integrated optimization algorithms into a Flask backend through REST APIs, collaborating with frontend teammates to deliver an interactive route planning application</li>
+        <li>Implemented the Held–Karp routing algorithm as the reference for the team’s <strong>48-scenario fleet benchmark</strong>.</li>
+        <li>Simulated accidents at historical NHTSA crash hotspots. Replanned blocked legs using Google Routes API alternatives or detours while preserving loaded trucks’ stop order.</li>
+        <li>Integrated the sponsor’s five-minute road speed forecasts into time-dependent travel times for the route solvers.</li>
+        <li>Wrote 16 pytest cases for replanning and charging logic and built a 19-stop, five-truck validation scenario.</li>
       </ul>
+    </div>
+
+    <div class="card fade-in">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Semantic Segmentation: Dilated Context vs. Skip Connections</div>
+          <div class="card-subtitle">PyTorch · ResNet · U-Net · PASCAL VOC</div>
+        </div>
+        <div class="card-meta">
+          <div class="card-date">Oct 2026 – Dec 2026</div>
+        </div>
+      </div>
+      <ul>
+        <li>Ran a 2×2 experiment to measure how dilated context and U-Net skip connections affect different segmentation errors.</li>
+        <li>Rebuilt a dilated context module as a zero-initialized residual block with batch normalization. The revised module raised mIoU from <strong>59.1% to 73.5%</strong> across three seeds and reduced horse-to-dog confusion from 16.7% to 0.5%.</li>
+        <li>Skip connections improved the boundary F-score by 2.1 points and increased latency by 63%.</li>
+      </ul>
+      <div style="margin-top:1rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a href="https://github.com/ZxZhang914/eecs442-semantic-segmentation" target="_blank" class="btn btn-outline" style="padding:0.4rem 0.9rem; font-size:0.78rem;">View on GitHub</a>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Battery SOH Estimation from Partial Discharges</div>
+          <div class="card-subtitle">Python · XGBoost · Conformal Prediction · FastAPI · Streamlit · Docker</div>
+        </div>
+        <div class="card-meta">
+          <div class="card-date">May 2026 – Dec 2026</div>
+        </div>
+      </div>
+      <ul>
+        <li>Identified target leakage in full-discharge features on the HUST Battery Dataset and engineered features relative to each cell’s first 10 cycles.</li>
+        <li>Using the first 18% of a discharge, achieved <strong>0.0096 test MAE</strong> and 0.0109 ± 0.0014 cross-validation MAE. All splits were grouped by cell.</li>
+        <li>Shipped a FastAPI service and Streamlit dashboard with conformal prediction intervals that achieved 93% empirical coverage at a 90% target. Added 47 pytest tests, CI, and Docker packaging.</li>
+      </ul>
+      <div style="margin-top:1rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a href="https://github.com/ZxZhang914/SOH_ML_proj" target="_blank" class="btn btn-outline" style="padding:0.4rem 0.9rem; font-size:0.78rem;">View on GitHub</a>
+        <a href="https://huggingface.co/spaces/warrenzzx/battery-soh-dashboard" target="_blank" class="btn btn-outline" style="padding:0.4rem 0.9rem; font-size:0.78rem;">Live Demo</a>
+      </div>
     </div>
 
     <div class="card fade-in">
@@ -640,27 +658,6 @@
     <div class="card fade-in">
       <div class="card-header">
         <div>
-          <div class="card-title">Battery SOH Prediction & Explainability Dashboard</div>
-          <div class="card-subtitle">Python · XGBoost · LSTM · SHAP · Streamlit · Docker</div>
-        </div>
-        <div class="card-meta">
-          <div class="card-date">May 2026 – Jul 2026</div>
-          <div class="card-location">Ann Arbor, MI</div>
-        </div>
-      </div>
-      <ul>
-        <li>Trained XGBoost and LSTM models on HUST Battery Dataset (77 cells, 146k cycles) for SOH regression with a cell-level train/test split; achieved XGBoost MAE=0.0174 / RMSE=0.0238 and LSTM MAE=0.0070 / RMSE=0.0094</li>
-        <li>Engineered 7 cycle-level features from raw discharge curves (voltage, current, cycle duration) as model inputs; applied SHAP analysis identifying cycle duration and current as dominant degradation indicators</li>
-        <li>Deployed interactive Streamlit dashboard on Hugging Face Spaces (Dockerized) with SOH degradation visualization, EOL estimation, and SHAP waterfall explainability</li>
-      </ul>
-      <div style="margin-top:1rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
-        <a href="https://huggingface.co/spaces/warrenzzx/battery-soh-dashboard" target="_blank" class="btn btn-outline" style="padding:0.4rem 0.9rem; font-size:0.78rem;">▶ Live Demo</a>
-      </div>
-    </div>
-
-    <div class="card fade-in">
-      <div class="card-header">
-        <div>
           <div class="card-title">Spotify Lyrics Viewer — Real-Time Floating Lyrics App</div>
           <div class="card-subtitle">Electron 30 · JavaScript · HTML · OAuth PKCE · Node.js</div>
         </div>
@@ -668,7 +665,6 @@
       <ul>
         <li>Built a cross-platform Electron desktop app that displays lyrics for the currently playing Spotify track in a frosted-glass, always-on-top overlay</li>
         <li>Implemented Spotify PKCE OAuth, multi-source lyric retrieval, synchronized highlighting, playback controls, auto-scroll, and adjustable typography</li>
-        <li><strong>In progress:</strong> Whisper-based forced alignment, LLM-assisted lyric disambiguation, streaming translation, and auto-update releases for daily use</li>
       </ul>
       <div style="margin-top:1rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
         <a href="https://github.com/ZxZhang914/Spotify-Lyrics-Viewer" target="_blank" class="btn btn-outline" style="padding:0.4rem 0.9rem; font-size:0.78rem;">⎇ View on GitHub</a>
@@ -687,50 +683,49 @@
       <div class="skill-card fade-in">
         <div class="skill-card-title">Languages</div>
         <div class="skill-tags">
-          <span class="skill-tag">C++</span>
+          <span class="skill-tag">C++17</span>
           <span class="skill-tag">Python</span>
           <span class="skill-tag">C</span>
           <span class="skill-tag">Java</span>
-          <span class="skill-tag">MATLAB</span>
           <span class="skill-tag">SQL</span>
           <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">HTML/CSS</span>
+          <span class="skill-tag">MATLAB</span>
         </div>
       </div>
       <div class="skill-card fade-in">
-        <div class="skill-card-title">Frameworks</div>
+        <div class="skill-card-title">ML &amp; Vision</div>
         <div class="skill-tags">
+          <span class="skill-tag">PyTorch</span>
           <span class="skill-tag">TensorFlow</span>
           <span class="skill-tag">Scikit-learn</span>
           <span class="skill-tag">XGBoost</span>
-          <span class="skill-tag">LightGBM</span>
-          <span class="skill-tag">React</span>
-          <span class="skill-tag">Electron</span>
           <span class="skill-tag">OpenCV</span>
-          <span class="skill-tag">Streamlit</span>
-        </div>
-      </div>
-      <div class="skill-card fade-in">
-        <div class="skill-card-title">Tools</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Snowflake</span>
-          <span class="skill-tag">Git</span>
-          <span class="skill-tag">Docker</span>
-          <span class="skill-tag">Google OR-Tools</span>
-          <span class="skill-tag">Hugging Face Spaces</span>
-        </div>
-      </div>
-      <div class="skill-card fade-in">
-        <div class="skill-card-title">Concepts</div>
-        <div class="skill-tags">
           <span class="skill-tag">CNN</span>
-          <span class="skill-tag">MLP</span>
           <span class="skill-tag">LSTM</span>
-          <span class="skill-tag">LASSO</span>
-          <span class="skill-tag">Gradient Boosting</span>
-          <span class="skill-tag">SHAP</span>
-          <span class="skill-tag">Feature Engineering</span>
-          <span class="skill-tag">Time-Series Analysis</span>
+          <span class="skill-tag">Conformal Prediction</span>
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-card-title">Software &amp; Tools</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">FastAPI</span>
+          <span class="skill-tag">Streamlit</span>
+          <span class="skill-tag">Electron</span>
+          <span class="skill-tag">pytest</span>
+          <span class="skill-tag">GitHub Actions CI</span>
+          <span class="skill-tag">SLURM (HPC)</span>
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-card-title">Optimization</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Google OR-Tools</span>
+          <span class="skill-tag">Vehicle Routing (VRP)</span>
+          <span class="skill-tag">Linear &amp; Integer Optimization</span>
+          <span class="skill-tag">Nonlinear Optimization</span>
         </div>
       </div>
     </div>
